@@ -23,6 +23,7 @@ app.use(
     origin: [
       "http://localhost:5173",
       "https://kjz1f9hm-5173.uks1.devtunnels.ms",
+      "https://attendance-frontend-2eeg.onrender.com",
     ],
   }),
 );
